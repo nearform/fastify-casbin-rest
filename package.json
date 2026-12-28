@@ -47,7 +47,7 @@
     "sinon": "^22.1.0",
     "snazzy": "^9.0.0",
     "standard": "^17.1.2",
-    "tstyche": "^7.1.0",
+    "tstyche": "^8.0.0",
     "typescript": "^7.0.2"
   }
 }
